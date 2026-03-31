@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../css/course/addccourse.css">
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <div class="logo">Logo Rikkei Academy</div>
+            <p class="slogan">Để nông dân biết Code</p>
+        </div>
+        <h1>HỆ THỐNG QUẢN LÝ SINH VIÊN RIKKEI</h1>
+        <button class="logout-btn">Đăng xuất</button>
+    </header>
+
+    <div class="container">
+        <!-- サイドバー（左側メニュー） -->
+        <nav class="sidebar">
+            <table class="table" border="1">
+                <tr class="theader">
+                    <td class="icon1">icon</td>
+                    <td class="text"><a href="../admin01.html">Bảng điều khiển</a></td>
+                </tr>
+                <tr>
+                    <td class="icon">Icon</td>
+                    <td class="text">Quản lý khóa học</td>
+                </tr>
+                <tr>
+                    <td class="icon">Icon</td>
+                    <td class="text">Quản lý lớp học</td>
+                </tr>
+                <tr>
+                    <td class="icon"> Icon</td>
+                    <td class="text">Quản lý sinh viên</td>
+                </tr>
+                <tr>
+                    <td class="icon">Icon</td>
+                    <td class="text">Quản lý tài khoản</td>
+                </tr>
+            </table>
+
+
+        </nav>
+
+        <!-- メインコンテンツ（右側統計情報） -->
+         <main class="main-content">
+    <h2 class="header-right">QUẢN LÝ KHÓA HỌC</h2>
+
+    <!-- 検索・操作エリア -->
+    <div class="action-bar">
+        <button class="add-btn"><a href="../../html/course/addcosrse.html">Thêm mới</a></button>
+        <div class="search-box">
+            <input type="text" placeholder="Nhập từ khóa học tìm kiếm">
+            <button class="search-btn">Tìm kiếm</button>
+        </div>
+        <div class="sort-box">
+            <label>Sắp xếp</label>
+            <select>
+                <option>Lựa chọn</option>
+                <option>Mã khóa học</option>
+                <option>Tên khóa học</option>
+                <option>Thời gian</option>
+                <option>Trạng Thái</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- データテーブル -->
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>Mã khóa học</th>
+                <th>Tên khóa học</th>
+                <th>Thời gian (giờ)</th>
+                <th>Trạng thái</th>
+                <th>Hành động</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- 例として1行分 -->
+            <tr>
+                <td>1</td>
+                <td>RA01</td>
+                <td>Khóa học 1</td>
+                <td>1000</td>
+                <td>Hoạt động</td>
+                <td>
+                    <button class="edit-btn">Sửa</button>
+                    <button class="delete-btn">Xóa</button>
+                </td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>RA02</td>
+                <td>Khóa học 2</td>
+                <td>2000</td>
+                <td>Không Hoạt động</td>
+                <td>
+                    <button class="edit-btn" >Sửa</button>
+                    <button class="delete-btn">Xóa</button>
+                </td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>RA03</td>
+                <td>Khóa học 3</td>
+                <td>1500</td>
+                <td>Hoạt động</td>
+                <td>
+                    <button class="edit-btn">Sửa</button>
+                    <button class="delete-btn">Xóa</button>
+                </td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>RA04</td>
+                <td>Khóa học 4</td>
+                <td>1000</td>
+                <td>Hoạt động</td>
+                <td>
+                    <button class="edit-btn">Sửa</button>
+                    <button class="delete-btn">Xóa</button>
+                </td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>RA05</td>
+                <td>Khóa học 5</td>
+                <td>1000</td>
+                <td>Hoạt động</td>
+                <td>
+                    <button class="edit-btn">Sửa</button>
+                    <button class="delete-btn">Xóa</button>
+                </td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>RA06</td>
+                <td>Khóa học 6</td>
+                <td>1000</td>
+                <td>Hoạt động</td>
+                <td>
+                    <button class="edit-btn">Sửa</button>
+                    <button class="delete-btn">Xóa</button>
+                </td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>RA07</td>
+                <td>Khóa học 7</td>
+                <td>1000</td>
+                <td>Hoạt động</td>
+                <td>
+                    <button class="edit-btn">Sửa</button>
+                    <button class="delete-btn">Xóa</button>
+                </td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>RA08</td>
+                <td>Khóa học 8</td>
+                <td>1000</td>
+                <td>Hoạt động</td>
+                <td>
+                    <button class="edit-btn">Sửa</button>
+                    <button class="delete-btn">Xóa</button>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>9</td>
+                <td>RA09</td>
+                <td>Khóa học 9</td>
+                <td>1000</td>
+                <td>Hoạt động</td>
+                <td>
+                    <button class="edit-btn">Sửa</button>
+                    <button class="delete-btn">Xóa</button>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>10</td>
+                <td>RA10</td>
+                <td>Khóa học 10</td>
+                <td>1000</td>
+                <td>Hoạt động</td>
+                <td>
+                    <button class="edit-btn">Sửa</button>
+                    <button class="delete-btn">Xóa</button>
+                </td>
+            </tr>
+            
+            <!-- これを10行繰り返すイメージです -->
+        </tbody>
+    </table>
+
+    <!-- ページネーション -->
+    <div class="pagination">
+        <button>Prev</button>
+        <button>1</button>
+        <button class="page-active">2</button>
+        <span>...</span>
+        <button>999</button>
+        <button>Next</button>
+    </div>
+</main>
+        
+    </div>
+    <footer class="footer"><span>Copyright Rikkei Academy @2023</span></footer>
+    <!-- モーダル本体 -->
+<div id="courseModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <span id="modalTitle">Modal - Thêm mới khóa học</span>
+            <button class="close-x" onclick="closeModal()"><a href="../../html/course/interface.html">X</a></button>
+        </div>
+        <div class="modal-body">
+            <div class="input-group">
+                <label>Mã khóa học (*)</label>
+                <input type="text" id="courseCode" placeholder="Nhập mã khóa học">
+            </div>
+            <div class="input-group">
+                <label>Tên khóa học (*)</label>
+                <input type="text" id="courseName" placeholder="Nhập tên khóa học">
+            </div>
+            <div class="input-group">
+                <label>Thời gian (*)</label>
+                <input type="date" id="courseTime" placeholder="Nhập thời gian">
+            </div>
+            <div class="input-group">
+                <label>Trạng thái</label>
+                <input type="radio" name="status" value="Hoạt động" checked> Hoạt động
+                <input type="radio" name="status" value="Không hoạt động"> Không hoạt động
+            </div>
+            <div class="modal-footer">
+                <button id="saveBtn" class="btn-primary">Thêm mới</button>
+                <button class="btn-secondary" onclick="closeModal()">Đóng</button>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="../../js/addcourse.js"></script>
+</body>
+</html>

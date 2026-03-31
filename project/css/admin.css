@@ -1,0 +1,132 @@
+/* 全体のリセット */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ヘッダーのデザイン */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 1px solid black;
+}
+
+.logo {
+    border: 1px solid black;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.slogan {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.logout-btn {
+    background-color: #ddd;
+    border: none;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+
+/* メインレイアウト（横並び） */
+.container {
+    width: 100%;
+    display: flex;
+    border-bottom: 1px solid black;
+    
+}
+
+/* サイドバー */
+.sidebar {
+    flex: 1;
+    padding: 40px;
+    font-size: 20px;
+    border-right: 1px solid black;
+}
+
+.table {
+    /*隣り合う枠線を１本にまとめる*/
+    border: 1px solid black;
+    border-spacing: 0;
+    background-color:  #999;
+
+}
+
+/* .table tr {
+    background-color: #999;
+    cursor: pointer;
+} */
+
+/* .table td {
+    font-size: 14px;
+    padding: 5px;
+} */
+
+.icon {
+    text-align: center;
+    width: 100px;
+}
+
+.text {
+    width: 250px;
+    text-align: left;
+}
+
+.table tr.theader {
+    background-color: #ffb366;
+
+}
+
+.icon1 {
+    background-color: #999;
+    text-align: center;
+}
+
+
+/* メインコンテンツ */
+/* .main-content {
+    flex: 3;
+    padding: 40px;
+    margin: 0 50px;
+}
+
+.stat-group {
+    margin-bottom: 30px;
+}
+
+.stat-group h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+.stat-group h3{
+    display: flex; /*Hành vi mặc định của display:flex là căn chính ngay bên trái   */
+    
+/* } */
+
+
+/* .stat-item {
+    display: flex;
+    width: 400px;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    padding-left: 99px;
+    /* icon分の余白 */
+/*} */
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.footer {
+    width: 100%;
+    text-align: center;
+    border: 1px solid black;
+    justify-content: center;
+    padding: 20px;
+
+}

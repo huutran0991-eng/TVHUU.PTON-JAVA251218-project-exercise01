@@ -1,0 +1,45 @@
+/* 全体の枠組み */
+.login-container {
+    width: 600px; /* 画像に近い横幅 */
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid black; /* 黒い枠線 */
+    text-align: center;
+}
+
+/* 1行ごとの設定 */
+.form-group {
+    display: flex; /* 横並びにする魔法の言葉 */
+    align-items: center; /* 上下の中央を合わせる */
+    margin-bottom: 15px; /* 行と行の隙間 */
+    justify-content: center; /* 全体を真ん中に寄せる */
+}
+
+/* ラベル（Emailなど）の設定 */
+.form-group label {
+    width: 100px; /* ラベルの幅を固定して、入力欄の左端を揃える */
+    text-align: left;
+    font-weight: bold;
+}
+
+/* 入力欄の設定 */
+.form-group input {
+    width: 300px; /* 入力欄の長さ */
+    padding: 5px;
+    border: 1px solid black;
+}
+
+/* ボタンの設定 */
+.button-container {
+    display: flex;
+    margin-left: 270px;
+
+}
+
+button {
+    background-color: #99cc88; /* 画像のような薄い緑色 */
+    border: 1px solid black;
+    padding: 5px 40px;
+    font-weight: bold;
+    cursor: pointer;      /* マウスカーソルを要素に乗せたときは、指の形みたいに（👆）に変わる */
+}
